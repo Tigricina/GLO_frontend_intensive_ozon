@@ -1,0 +1,25 @@
+{
+  "name": "glo_frontend_intensive_ozon",
+  "version": "1.0.0",
+  "description": "The main intensive in november is the frontend for store like the Ozone on JS+ Next.js",
+  "main": "index.js",
+  "scripts": {
+    "build": "webpack --mode=production",
+    "watch": "webpack --watch --mode=development"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tigricina/GLO_frontend_intensive_ozon.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Tigricina/GLO_frontend_intensive_ozon/issues"
+  },
+  "homepage": "https://github.com/Tigricina/GLO_frontend_intensive_ozon#readme",
+  "devDependencies": {
+    "webpack": "^5.102.1",
+    "webpack-cli": "^6.0.1"
+  }
+}
